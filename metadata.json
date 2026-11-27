@@ -1,0 +1,6 @@
+{
+  "name": "LOOPBOUND",
+  "description": "Original fast-paced territory-capture arcade game with touch controls, 10 themed arenas, 13 modes, AI personalities, and real-time WebSocket multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
